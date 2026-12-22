@@ -56,6 +56,12 @@
     build: {
       target: 'esnext',
       outDir: 'dist',
+      rollupOptions: {
+        input: {
+          main: path.resolve(__dirname, 'index.html'),
+          merchantConnect: path.resolve(__dirname, 'events/merchant-connect-2027/index.html'),
+        },
+      },
     },
     server: {
       port: 3000,
